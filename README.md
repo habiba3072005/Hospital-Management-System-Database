@@ -2,7 +2,7 @@
 
 A relational database project for a **Hospital Management System**, designed to centralize and streamline core hospital operations — patient records, doctor assignments, appointments, medications, departments, and billing — along with a simple GUI to interact with the database.
 
-## 📋 Overview
+##  Overview
 
 The goal of this project is to design and implement a normalized relational database that simplifies hospital operations, plus a lightweight frontend interface demonstrating integration between the database and end users.
 
@@ -12,7 +12,7 @@ The goal of this project is to design and implement a normalized relational data
 - **Patients** – smoother experience with appointments, medications, and bills
 - **Tech Teams** – maintain and extend the system in the future
 
-## 🎯 Key Functionalities
+##  Key Functionalities
 
 - **Patient Management** – personal details, medical history, legal guardians, contact info
 - **Doctor Management** – specialization, assigned department, and schedule
@@ -21,7 +21,7 @@ The goal of this project is to design and implement a normalized relational data
 - **Department Management** – hospital structure and assigned doctors
 - **Billing** – generate and manage patient bills and payment status
 
-## 🗂️ Entity-Relationship Diagram (ERD)
+##  Entity-Relationship Diagram (ERD)
 
 **Entities:** Patient, Doctor, Appointment, Medicine, Department, Family Members, Billing
 
@@ -43,7 +43,7 @@ The goal of this project is to design and implement a normalized relational data
 - **Takes** (Patient ↔ Medicine) – many-to-many
 - **Has** (Patient ↔ Billing) – total / partial participation
 
-## 🏗️ Database Schema & Tables
+##  Database Schema & Tables
 
 The database includes the following normalized tables:
 
@@ -61,14 +61,14 @@ The database includes the following normalized tables:
 
 Foreign keys maintain referential integrity across all relationships, and the schema follows normalization rules to eliminate redundancy.
 
-## 🧩 Normalization
+##  Normalization
 
 The design was normalized through **1NF, 2NF, and beyond**:
 - **1NF:** Ensured atomic values, eliminated repeating groups (e.g., separated phone numbers into their own table), and defined unique primary keys.
 - **2NF:** Removed partial dependencies by splitting composite-key tables (e.g., Patient/Medicine, Doctor/Appointment, Doctor/Department) into independent entities connected via junction tables.
 - Further decomposition ensured every non-key attribute depends only on the whole primary key, improving data integrity and scalability.
 
-## 💻 SQL Implementation
+##  SQL Implementation
 
 Implemented in SQL Server, including:
 - `CREATE DATABASE` and `CREATE TABLE` statements with primary/foreign key constraints
@@ -81,7 +81,7 @@ Implemented in SQL Server, including:
   - Doctor + Department
   - Appointments + Patients / Doctors
 
-## 🖥️ Graphical User Interface (GUI)
+##  Graphical User Interface (GUI)
 
 A simple desktop GUI was built to interact with the patient data, supporting:
 - **Add Patient** – input new patient records
@@ -90,12 +90,12 @@ A simple desktop GUI was built to interact with the patient data, supporting:
 - **Search Patient** – look up by first/last name
 - **View Table** – display all patient records
 
-## 🛠️ Tools Used
+##  Tools Used
 - SQL Server (database design & implementation)
 - Draw.io / ERD tool (Entity-Relationship Diagram & normalization diagrams)
 - Desktop GUI framework (patient data interface)
 
-## 👥 Team Members
+##  Team Members
 
 | ID | Name | Role |
 |---|---|---|
@@ -105,17 +105,11 @@ A simple desktop GUI was built to interact with the patient data, supporting:
 | 23012280 | Wafaa Gamal Elrashidy | ERD |
 | 23010118 | Ziad Mostafa Mohamed | Database Schema |
 | 23011155 | Mariam Mahmoud Abdelkhaleq | SQL Implementation |
-| 23011066 | Habiba Yehia Shaaban | Normalization |
+| 23011066 | Habiba Yehia Shaaban | data population + ERD + Normalization |
 | 23010137 | Habiba Samy Mohamed Youssef | SQL Implementation |
 
-## 💡 Conclusion
+##  Conclusion
 
 This system provides a comprehensive, scalable, and normalized solution for managing hospital operations — improving efficiency in patient care, doctor scheduling, medication tracking, and billing.
 
-## 📌 How to Use
-1. Clone this repository
-2. Run the SQL script to create the database and populate sample data
-3. Run the GUI application to interact with patient records
-
 ---
-*Feel free to fork this project or reach out with suggestions for improvement!*
